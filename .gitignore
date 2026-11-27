@@ -1,0 +1,4 @@
+.DS_Store
+/Mini_Shell
+*.o
+*.dSYM/
