@@ -51,16 +51,6 @@ Mini_Shell/
 └── README.md
 ```
 
-## Roadmap
-
-- [ ] Add built-ins such as `cd`, `pwd`, and `help`
-- [ ] Show the exit status of the last command
-- [ ] Handle quoted arguments and escape characters
-- [ ] Add file redirection (`<`, `>`, `>>`)
-- [ ] Reap completed background processes and add job control
-- [ ] Add a Makefile
-
 ## Known limitations
 
 - Quotes and escape characters are unsupported, so `"a b"` becomes two tokens and every `|` is treated as a pipe operator.
-- The input and argument growth paths do not handle allocation failure safely.
